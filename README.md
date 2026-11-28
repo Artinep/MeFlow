@@ -56,7 +56,7 @@ Download, install, Run... That's it!
 
 If download button wont work, Please, copy and paste this:
 
-https://github.com/NoobDev007/MeFlow/releases/tag/v0.6.0-win10_64bit
+https://github.com/NoobDev007/MeFlow/releases/latest/download/MeFlow-Setup.exe
 
 # License
 
