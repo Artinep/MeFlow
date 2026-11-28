@@ -13,7 +13,7 @@ The application was created as hands-on experience with C++, web3, Ethereum netw
 - The Application is Password protected. Set a password at startup, then you're free to do whatever you please with the app without any further restrictions, 
 - Side to side dashboard : Money streaming flows + Web interface :
     - User-friendly action buttons for money flows, money status for incoming and outgoing streams, ...,
-    - A web interface to browse your favorite sites : zoom, whatsapp, facebook, skype, ...,
+    - A web interface to browse your favorite sites : zoom, whatsapp, facebook, ...,
 - An Ethereum wallet where you are free to withdraw or spend your money whenever and wherever you want (It's important to leave a small amount of native token in your account because transaction on the Ethereum network require native token as a gas fees),
 - A history page displays all of the application's internal activities,
 - Available on most mainnet blockchain network : Ethereum, Optimism, BSC (BNB Smart Chain), Gnosis (XDAI), Polygon, Arbitrum, Base, Avalanche... You can test MeFlow on Fuji.
@@ -40,15 +40,19 @@ Download, install, Run... That's it!
 
 - How about Regulation? Find out about the regulation in your country whether it is illegal to use internet or to have your own source of income or if it is illegal to share money freely... And give to Caesar what belongs to Caesar.
 
-- Is the app compliant with regulations? YES, it complies with KYC regulations and human rights : Everything you do with Ethereum is publicly recorded on the blockchain. An app is only pictures and text displayed on your screen... just use it!
+- Is the app compliant with regulations? YES, it complies with KYC regulations and human rights : Everything you do with Ethereum is publicly recorded on the blockchain. An app is only pictures and text displayed on your screen... just f****** use it!
 
 - Do i think? YES, therefore you are.
 
 # Download
 
-[![Download]( https://img.shields.io/badge/Google%20Drive-8A2BE2)](https://drive.google.com/file/d/1hgJTq3NM96458z1h0lqeNVh-Tp6NTavY/view?usp=sharing)
+[![Download](https://img.shields.io/badge/Google%20Drive-8A2BE2)](https://drive.google.com/file/d/1hgJTq3NM96458z1h0lqeNVh-Tp6NTavY/view?usp=sharing)
 
-[![Download]( https://img.shields.io/badge/Drop%20Box-8A2BE2)](https://www.dropbox.com/scl/fi/g3s8jnbq4aejqtyoxl9aa/MeFlow-Setup.exe?rlkey=gxxtyuogx63nkm8zdjk6gcjjm&st=omli8vf1&dl=0)
+[![Download](https://img.shields.io/badge/Drop%20Box-8A2BE2)](https://www.dropbox.com/scl/fi/g3s8jnbq4aejqtyoxl9aa/MeFlow-Setup.exe?rlkey=gxxtyuogx63nkm8zdjk6gcjjm&st=omli8vf1&dl=0)
+
+# Release
+
+https://github.com/NoobDev007/MeFlow/releases/tag/v0.6.0-win10_64bit
 
 # License
 
