@@ -25,19 +25,15 @@ It's free, but starting a token stream and withdrawing token cost small gas fee 
 
 Download, install, Run... That's it!
 
-# Download
+# Release
+
+[Download latest MeFlow for Windows](https://github.com/NoobDev007/MeFlow/releases/latest/download/MeFlow-Setup.exe)
+
+# Download (old)
 
 [![Download](https://img.shields.io/badge/Google%20Drive-8A2BE2)](https://drive.google.com/file/d/1hgJTq3NM96458z1h0lqeNVh-Tp6NTavY/view?usp=sharing)
 
 [![Download](https://img.shields.io/badge/Drop%20Box-8A2BE2)](https://www.dropbox.com/scl/fi/g3s8jnbq4aejqtyoxl9aa/MeFlow-Setup.exe?rlkey=gxxtyuogx63nkm8zdjk6gcjjm&st=omli8vf1&dl=0)
-
-# Release
-
-[Download MeFlow for Windows](https://github.com/NoobDev007/MeFlow/releases/latest/download/MeFlow-Setup.exe)
-
-If download button wont work, Please, copy and paste this:
-
-https://github.com/NoobDev007/MeFlow/releases/latest/download/MeFlow-Setup.exe
 
 # License
 
