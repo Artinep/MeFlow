@@ -27,9 +27,9 @@ Download, install, Run... That's it!
 
 # Release
 
-[Download latest MeFlow for Windows](https://github.com/NoobDev007/MeFlow/releases/latest/download/MeFlow-Setup.exe)
+[Download latest MeFlow for Windows](https://github.com/Artinep/MeFlow/releases/latest/download/MeFlow-Setup.exe)
 
-# Download (old)
+# Download
 
 [![Download](https://img.shields.io/badge/Google%20Drive-8A2BE2)](https://drive.google.com/file/d/1hgJTq3NM96458z1h0lqeNVh-Tp6NTavY/view?usp=sharing)
 
